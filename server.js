@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 const express = require('express');
 const mongoose = require('mongoose');
@@ -87,4 +88,16 @@ app.delete('/products/:id', async (req, res) => {
 
 app.listen(3000, () => {
   console.log('Server running on port 3000');
+=======
+const http = require('http');
+const server = http.createServer((req, res) => {
+    res.writeHead(200, {
+        'Content-Type': 'text/plain'
+    });
+    res.end('hello world');
+});
+
+server.listen(3000, () => {
+    console.log('Server running at http://localhost:3000');
+>>>>>>> e8e989bfa772afc0f875f0ef9125cbf56fd352b3
 });
